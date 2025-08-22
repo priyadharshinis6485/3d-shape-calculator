@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Shape Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>3D Shape Calculator</h1>
+
+    <!-- Cuboid -->
+    <section>
+      <h2>Cuboid</h2>
+      <img src="/img/cuboid.png" width="300" height="200" />
+      <label>Length: <input type="number" id="lengthCuboid" /></label>
+      <label>Width: <input type="number" id="widthCuboid" /></label>
+      <label>Height: <input type="number" id="heightCuboid" /></label>
+      <button onclick="calculateCuboid()">Calculate</button>
+      <p>Volume: <span id="volumeCuboid"></span></p>
+      <p>Total Surface Area: <span id="tsaCuboid"></span></p>
+      <p>Curved Surface Area: <span id="csaCuboid"></span></p>
+    </section>
+
+    <!-- Cube -->
+    <section>
+      <h2>Cube</h2>
+      <img src="/img/cube.png" width="300" height="200" />
+      <label>Side: <input type="number" id="sideCube" /></label>
+      <button onclick="calculateCube()">Calculate</button>
+      <p>Volume: <span id="volumeCube"></span></p>
+      <p>Total Surface Area: <span id="tsaCube"></span></p>
+      <p>Curved Surface Area: <span id="csaCube"></span></p>
+    </section>
+
+    <!-- Cylinder -->
+    <section>
+      <h2>Cylinder</h2>
+      <img src="/img/cylinder.jpg" width="300" height="200" />
+      <label>Radius: <input type="number" id="radiusCylinder" /></label>
+      <label>Height: <input type="number" id="heightCylinder" /></label>
+      <button onclick="calculateCylinder()">Calculate</button>
+      <p>Volume: <span id="volumeCylinder"></span></p>
+      <p>Total Surface Area: <span id="tsaCylinder"></span></p>
+      <p>Curved Surface Area: <span id="csaCylinder"></span></p>
+    </section>
+
+    <!-- Cone -->
+    <section>
+      <h2>Cone</h2>
+      <img src="/img/cone.png" width="300" height="200" />
+      <label>Radius: <input type="number" id="radiusCone" /></label>
+      <label>Height: <input type="number" id="heightCone" /></label>
+      <button onclick="calculateCone()">Calculate</button>
+      <p>Volume: <span id="volumeCone"></span></p>
+      <p>Total Surface Area: <span id="tsaCone"></span></p>
+      <p>Curved Surface Area: <span id="csaCone"></span></p>
+    </section>
+
+    <!-- Sphere -->
+    <section>
+      <h2>Sphere</h2>
+      <img src="/img/sphere.jpeg" width="300" height="200" />
+      <label>Radius: <input type="number" id="radiusSphere" /></label>
+      <button onclick="calculateSphere()">Calculate</button>
+      <p>Volume: <span id="volumeSphere"></span></p>
+      <p>Total Surface Area: <span id="tsaSphere"></span></p>
+      <p>Curved Surface Area: <span id="csaSphere"></span></p>
+    </section>
+
+    <!-- Hemisphere -->
+    <section>
+      <h2>Hemisphere</h2>
+      <img src="/img/hemisphere.png" width="300" height="200" />
+      <label>Radius: <input type="number" id="radiusHemisphere" /></label>
+      <button onclick="calculateHemisphere()">Calculate</button>
+      <p>Volume: <span id="volumeHemisphere"></span></p>
+      <p>Total Surface Area: <span id="tsaHemisphere"></span></p>
+      <p>Curved Surface Area: <span id="csaHemisphere"></span></p>
+    </section>
+
+    <!-- Triangular Prism -->
+    <section>
+      <h2>Triangular Prism</h2>
+      <img src="/img/triangle prism.png" width="300" height="200" />
+      <label>Base: <input type="number" id="baseTP" /></label>
+      <label>Height of Triangle: <input type="number" id="heightTP" /></label>
+      <label>Length of Prism: <input type="number" id="lengthTP" /></label>
+      <button onclick="calculateTP()">Calculate</button>
+      <p>Volume: <span id="volumeTP"></span></p>
+      <p>Total Surface Area: <span id="tsaTP"></span></p>
+      <p>Curved Surface Area: <span id="csaTP"></span></p>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
